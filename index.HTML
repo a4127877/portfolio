@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Najmo yuusuf | Nursing Portfolio</title>
+
+  <style>
+    /* ---------- RESET ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f4f8fb;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* ---------- NAV ---------- */
+    nav {
+      background: #0b7285;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+    }
+
+    nav h1 {
+      font-size: 22px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #0b7285, #74c0fc);
+      color: white;
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    /* ---------- SECTIONS ---------- */
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #0b7285;
+    }
+
+    /* ---------- ABOUT ---------- */
+    .about p {
+      text-align: center;
+      font-size: 17px;
+    }
+
+    /* ---------- SKILLS ---------- */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .skill {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    /* ---------- EXPERIENCE ---------- */
+    .experience {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    .experience h3 {
+      color: #0b7285;
+      margin-bottom: 10px;
+    }
+
+    /* ---------- CONTACT ---------- */
+    .contact {
+      text-align: center;
+    }
+
+    .contact button {
+      margin-top: 15px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 5px;
+      background: #0b7285;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .contact button:hover {
+      background: #095c6b;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #0b7285;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <h1>Najmo</h1>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h2>Hello, I’m Najmo</h2
+<p1> fadlan isoo wac</p1>SSS
+    <p>A compassionate and dedicated nurse focused on providing high-quality patient care.</p>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I am a nurse with a strong passion for healthcare, patient safety, and compassionate care.
+      I enjoy working in team environments and supporting patients physically and emotionally.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">Patient Care</div>
+      <div class="skill">Vital Signs Monitoring</div>
+      <div class="skill">Medication Administration</div>
+      <div class="skill">Infection Control</div>
+      <div class="skill">Communication</div>
+      <div class="skill">Teamwork</div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="experience">
+      <h3>Nurse</h3>
+      <p><strong>Healthcare Facility</strong> — Present</p>
+      <p>
+        • Provided compassionate patient care<br>
+        • Assisted doctors and healthcare teams<br>
+        • Maintained patient records and safety standards
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Click the button to see a message.</p>
+    <button onclick="showMessage()">Contact Me</button>
+    <p id="message" style="margin-top:15px; font-weight:bold;"></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Najmo | Nursing Portfolio</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").innerText =
+        "Thank you for visiting my portfolio!";
+    }
+  </script>
+
+</body>
+</html>
